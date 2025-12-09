@@ -1,0 +1,14 @@
+C:\Users\ronal\RiderProjects\3practicaf\3practicaf\bin\Debug\net9.0\3practicaf.exe
+C:\Users\ronal\RiderProjects\3practicaf\3practicaf\bin\Debug\net9.0\3practicaf.deps.json
+C:\Users\ronal\RiderProjects\3practicaf\3practicaf\bin\Debug\net9.0\3practicaf.runtimeconfig.json
+C:\Users\ronal\RiderProjects\3practicaf\3practicaf\bin\Debug\net9.0\3practicaf.dll
+C:\Users\ronal\RiderProjects\3practicaf\3practicaf\bin\Debug\net9.0\3practicaf.pdb
+C:\Users\ronal\RiderProjects\3practicaf\3practicaf\obj\Debug\net9.0\3practicaf.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ronal\RiderProjects\3practicaf\3practicaf\obj\Debug\net9.0\3practicaf.AssemblyInfoInputs.cache
+C:\Users\ronal\RiderProjects\3practicaf\3practicaf\obj\Debug\net9.0\3practicaf.AssemblyInfo.cs
+C:\Users\ronal\RiderProjects\3practicaf\3practicaf\obj\Debug\net9.0\3practicaf.csproj.CoreCompileInputs.cache
+C:\Users\ronal\RiderProjects\3practicaf\3practicaf\obj\Debug\net9.0\3practicaf.dll
+C:\Users\ronal\RiderProjects\3practicaf\3practicaf\obj\Debug\net9.0\refint\3practicaf.dll
+C:\Users\ronal\RiderProjects\3practicaf\3practicaf\obj\Debug\net9.0\3practicaf.pdb
+C:\Users\ronal\RiderProjects\3practicaf\3practicaf\obj\Debug\net9.0\3practicaf.genruntimeconfig.cache
+C:\Users\ronal\RiderProjects\3practicaf\3practicaf\obj\Debug\net9.0\ref\3practicaf.dll
