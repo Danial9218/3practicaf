@@ -1,106 +1,4 @@
-﻿// using System;
-// using System.Threading;
-// using _2practica.Core;
-// using _2practica.Items;
-// using _2practica.Weapons;
-//
-// namespace _2practica
-// {
-//     class Program
-//     {
-//         static void Main(string[] args)
-//         {
-//             Console.WriteLine("=== RPG с системой инвентаря и оружия ===\n");
-//             
-//             var player = new Player(name: "Рома", maxHealth: 200);
-//             
-//             // Добавляем предметы
-//             Console.WriteLine("Добавляем предметы в инвентарь игрока...");
-//             player.ReceiveItem(new HealthPotion());
-//             player.ReceiveItem(new DamageAmulet());
-//             player.ReceiveItem(new HealthPotion());
-//             
-//             player.Inventory.ListItems();
-//             Console.WriteLine();
-//             
-//             // Выбираем оружие
-//             Console.WriteLine("Выберите оружие для экипировки:");
-//             Console.WriteLine("1. Меч (ближний бой)");
-//             Console.WriteLine("2. Лук (дальний бой)");
-//             Console.WriteLine("3. Посох (магия)");
-//             
-//             Console.Write("Ваш выбор: ");
-//             if (int.TryParse(Console.ReadLine(), out int weaponChoice))
-//             {
-//                 switch (weaponChoice)
-//                 {
-//                     case 1:
-//                         player.EquippedWeapon = new Sword();
-//                         break;
-//                     case 2:
-//                         player.EquippedWeapon = new Bow();
-//                         break;
-//                     case 3:
-//                         player.EquippedWeapon = new Staff();
-//                         break;
-//                 }
-//             }
-//             
-//             if (player.EquippedWeapon != null)
-//             {
-//                 Console.WriteLine($"{player.Name} экипировал {player.EquippedWeapon.Name}");
-//             }
-//             
-//             Console.WriteLine("\n=== Начинаем бой ===\n");
-//             
-//             // Создаем врага
-//             var enemy = new Enemy("Волк", maxHealth: 150);
-//             enemy.EquippedWeapon = new Sword();
-//             
-//             // Симуляция боя
-//             for (int round = 1; round <= 3; round++)
-//             {
-//                 Console.WriteLine($"\n--- Раунд {round} ---");
-//                 
-//                 // Ход игрока
-//                 Console.WriteLine($"{player.Name} атакует:");
-//                 double playerDamage = player.DoSomeDmg(1.5);
-//                 enemy.TakeDamage(playerDamage);
-//                 Console.WriteLine($"{enemy.Name} получил {playerDamage:F2} урона. Осталось HP: {enemy.Health:F2}");
-//                 
-//                 if (enemy.isDead)
-//                 {
-//                     Console.WriteLine($"{enemy.Name} побежден!");
-//                     break;
-//                 }
-//                 
-//                 // Ход врага
-//                 Console.WriteLine($"\n{enemy.Name} атакует:");
-//                 double enemyDamage = enemy.DoSomeDmg(1.2);
-//                 player.TakeDamage(enemyDamage);
-//                 Console.WriteLine($"{player.Name} получил {enemyDamage:F2} урона. Осталось HP: {player.Health:F2}");
-//                 
-//                 // Использование предмета
-//                 if (player.Health < 100 && player.Inventory.Count > 0)
-//                 {
-//                     Console.WriteLine($"\n{player.Name} использует предмет из инвентаря...");
-//                     player.UseItem(0);
-//                     player.Inventory.ListItems();
-//                 }
-//                 
-//                 Thread.Sleep(1000);
-//             }
-//             
-//             Console.WriteLine("\n=== Игра завершена ===");
-//             Console.WriteLine($"{player.Name}: {player.Health:F2} HP, Уровень: {player.Level}");
-//             Console.WriteLine($"Предметов в инвентаре: {player.Inventory.Count}");
-//         }
-//     }
-// }
-
-
-
-using System;
+﻿using System;
 using System.Threading;
 using _2practica.Core;
 using _2practica.Items;
@@ -289,7 +187,7 @@ namespace _2practica
             if (int.TryParse(Console.ReadLine(), out int itemNum) && 
                 itemNum >= 1 && itemNum <= player.Inventory.Count)
             {
-                // Используем предмет (индекс -1, так как для пользователя нумерация с 1)
+                
                 player.UseItem(itemNum - 1);
                 
                 // Если это зелье, покажем обновленное здоровье
@@ -325,8 +223,7 @@ namespace _2practica
         static void Defend(Player player)
         {
             Console.WriteLine($"{player.Name} принимает защитную стойку!");
-            // В реальной реализации здесь можно было бы добавить временный бонус к уклонению
-            // player.EvadeChance += 20; // например
+            
         }
         
         static void EnemyTurn(Player player, Enemy enemy)
