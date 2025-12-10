@@ -46,9 +46,9 @@ namespace _2practica
         static void EquipWeapon(Player player)
         {
             Console.WriteLine("Выберите оружие для экипировки:");
-            Console.WriteLine("1. Меч стали (ближний бой, урон: 15)");
-            Console.WriteLine("2. Дубовый лук (дальний бой, урон: 12)");
-            Console.WriteLine("3. Посох мага (магия, урон: 18)");
+            Console.WriteLine("1. Меч  (ближний бой, урон: 15)");
+            Console.WriteLine("2. Лук (дальний бой, урон: 12)");
+            Console.WriteLine("3. Посох (магия, урон: 18)");
             Console.WriteLine("4. Без оружия (базовый урон: 10)");
             
             Console.Write("Ваш выбор: ");

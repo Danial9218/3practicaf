@@ -4,7 +4,7 @@ namespace _2practica.Weapons
 {
     public class Sword : IWeapon
     {
-        public string Name => "Меч стали";
+        public string Name => "Меч";
         public double BaseDamage => 15.0;
         public double EffectiveRange => 8.0;
 

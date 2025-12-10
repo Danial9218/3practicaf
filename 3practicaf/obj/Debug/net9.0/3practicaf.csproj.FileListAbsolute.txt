@@ -12,3 +12,4 @@ C:\Users\ronal\RiderProjects\3practicaf\3practicaf\obj\Debug\net9.0\refint\3prac
 C:\Users\ronal\RiderProjects\3practicaf\3practicaf\obj\Debug\net9.0\3practicaf.pdb
 C:\Users\ronal\RiderProjects\3practicaf\3practicaf\obj\Debug\net9.0\3practicaf.genruntimeconfig.cache
 C:\Users\ronal\RiderProjects\3practicaf\3practicaf\obj\Debug\net9.0\ref\3practicaf.dll
+C:\Users\ronal\RiderProjects\3practicaf\3practicaf\obj\Debug\net9.0\3practicaf.sourcelink.json

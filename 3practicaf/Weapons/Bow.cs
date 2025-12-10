@@ -5,7 +5,7 @@ namespace _2practica.Weapons
 {
     public class Bow : IWeapon
     {
-        public string Name => "Дубовый лук";
+        public string Name => "Лук";
         public double BaseDamage => 12.0;
         public double EffectiveRange => 30.0;
 

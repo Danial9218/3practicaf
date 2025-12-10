@@ -4,7 +4,7 @@ namespace _2practica.Weapons
 {
     public class Staff : IWeapon
     {
-        public string Name => "Посох мага";
+        public string Name => "Посох";
         public double BaseDamage => 18.0;
         public double EffectiveRange => 20.0;
 
