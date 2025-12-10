@@ -13,6 +13,10 @@ namespace _2practica.Core
             Experience = 0;
             Inventory = new Inventory(5);
         }
+        public void IncreaseBaseDamage(double multiplier)
+        {
+            _baseDamage *= multiplier;
+        }
 
         public int Level { get; private set; }
         public double Experience { get; private set; }
